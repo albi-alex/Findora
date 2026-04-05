@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Node.js
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Project specific
+backend/uploads/
+uploads/
+*.db
+findora.db
+.DS_Store
+.vscode/
+.idea/
